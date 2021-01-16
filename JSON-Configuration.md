@@ -1,0 +1,1 @@
+To configure the various properties of biomes, blocks, and items, you can use the JSON config built into the mod to modify specific block temperatures, that way you can make yourself burn to death if you get too close to that jumbo furnace you built.
